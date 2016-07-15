@@ -7,6 +7,6 @@
   "recordids": [
     "{RECORD-ID-1}",
     "{RECORD-ID-2}",
-    "{RECORD-ID-3}"
+    ...
   ]
 }`
