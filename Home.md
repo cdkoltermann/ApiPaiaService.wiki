@@ -1,6 +1,8 @@
 # Welcome to the ApiPaiaService (fork) wiki!
 
-### Example JSON object for cases "favor", "unfavor", "favorites"
+## JSON structures
+
+### Template
 
 `{
   "list": "{LIST-NAME}",
@@ -8,5 +10,15 @@
     "{RECORD-ID-1}",
     "{RECORD-ID-2}",
     ...
+  ]
+}`
+
+### Example
+`{
+  "list": "Küng",
+  "recordids": [
+    "HT003535512",
+    "HT000229746",
+    "HT007082241"
   ]
 }`
