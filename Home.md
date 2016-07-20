@@ -6,4 +6,4 @@ Working on this fork, cdkoltermann adds favorites list functionality to PaiaServ
 * deleting previously generated lists,
 * getting a backup copy of all patrons' lists.
 
-[Some useful JSON structures](https://github.com/cdkoltermann/ApiPaiaService/wiki/JSON-structures)
+Favorites lists are stored in a [Redis](http://redis.io/) database.
